@@ -1,0 +1,29 @@
+{
+  "name": "prohelth-next",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@iconify/react": "^6.0.2",
+    "bootstrap": "^5.3.8",
+    "html-react-parser": "^6.0.1",
+    "next": "^15.5.4",
+    "react": "^19.2.5",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^19.2.5",
+    "react-masonry-css": "^1.0.16",
+    "react-modal-image": "^2.6.0",
+    "react-slick": "^0.31.0",
+    "sass": "^1.99.0",
+    "slick-carousel": "^1.8.1"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "^15.5.4"
+  }
+}
